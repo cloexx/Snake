@@ -7,7 +7,7 @@ body {
 }
 
 /*Imagen con 200 pixeles */
-#logo {
+.logo {
 
     width: 200px;
 
@@ -23,13 +23,7 @@ nav a {
     color:white;
     font-weight: bold;
 }
-/*h1 y h2 en color plomo*/
-h1,h2 {
 
-    color: #464444;
-    
-    
-}
 /*Clase destacado con texto centrado y de color aqua*/
 .destacado {
    text-align: center;
@@ -44,3 +38,11 @@ h1,h2 {
             padding: 6px;
             
         }
+
+header h1 {
+    color: red;
+}
+
+h2 {
+    color: white;
+}
