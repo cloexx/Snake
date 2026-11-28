@@ -35,3 +35,12 @@ h1,h2 {
    text-align: center;
    color: aqua;
 }
+
+   table,
+        th,
+        td {
+            border: 1px solid white;
+            border-collapse: collapse;
+            padding: 6px;
+            
+        }
