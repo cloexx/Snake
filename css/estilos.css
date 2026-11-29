@@ -12,6 +12,7 @@ body {
   font-family: "Courier New", Courier, monospace;
   margin: 0;
   
+  
 }
 /*Heredamos del padre el tipo de letra*/
 input, select, textarea {
@@ -36,7 +37,7 @@ td {
 h2 {
   color: white;
 }
-/*Imagenes sin colapsar
+/*Imagenes sin colapsar*/
 img{
   max-width: 100%;
   height: auto;
@@ -67,7 +68,8 @@ main {
   border-radius: 50px;
   background-color: rgb(51, 56, 56);
   padding: 10px;
-  margin: 20px;
+  margin: 0 auto;
+  max-width: 1400px;
 }
 
 footer{
