@@ -3,6 +3,9 @@
 /*
 color del fondo del body negro y del texto blanco.
 */
+*{
+  box-sizing: border-box;
+}
 body {
   background-color: #000000;
   color: white;
@@ -33,7 +36,11 @@ td {
 h2 {
   color: white;
 }
-
+/*Imagenes sin colapsar
+img{
+  max-width: 100%;
+  height: auto;
+}
 /*ESTRUCTURA*/
 
 /*header con color de fondo plomo y texto centrado*/
@@ -76,9 +83,25 @@ footer{
 /*Links sin subrrayado, color blanco y en negrita*/
 nav a {
   text-decoration: none;
-  color: rgb(31, 51, 51);
+  color: aqua(31, 51, 51);
   font-weight: bold;
+  display: inline-block;
+  background-color: gray;
+  padding: 10px;
+  margin: 10px;
+  border: 4px dashed aqua;
+
  
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
 }
 
 
