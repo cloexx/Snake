@@ -2,61 +2,53 @@
 color del fondo del body negro y del texto blanco.
 */
 body {
-    background-color: #000000;
-    color: white;
+  background-color: #000000;
+  color: white;
+  font-family: "Courier New", Courier, monospace;
 }
 /*Color blanco a los subtitulos*/
 
 h2 {
-    color: white;
+  color: white;
 }
 /*Color a lo titulos solo que estan dentro de los header*/
 header h1 {
-    color: red;
+  color: red;
 }
 
 /*header con color de fondo plomo y texto centrado*/
 header {
-background-color: #a39696;
-text-align: center;
+  background-color: #a39696;
+  text-align: center;
 }
-
-
-
-
-
-
 
 /*Imagen con 200 pixeles */
 .logo {
-
-    width: 200px;
-
+  width: 200px;
 }
 
 /*Links sin subrrayado, color blanco y en negrita*/
 nav a {
-    text-decoration: none;
-    color:white;
-    font-weight: bold;
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
 }
-
 
 /*Clase destacado con texto centrado y de color aqua*/
 .destacado {
-   text-align: center;
-   color: aqua;
+  text-align: center;
+  color: aqua;
 }
 
 /*Lineas visibles de las tablas*/
-   table,
-        th,
-        td {
-            border: 1px solid white;
-            border-collapse: collapse;
-            padding: 6px;
-            
-        }
+table,
+th,
+td {
+  border: 1px solid white;
+  border-collapse: collapse;
+  padding: 6px;
+}
 
-
-
+td {
+  color: orange;
+}
