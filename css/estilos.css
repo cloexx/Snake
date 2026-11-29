@@ -5,6 +5,27 @@ body {
     background-color: #000000;
     color: white;
 }
+/*Color blanco a los subtitulos*/
+
+h2 {
+    color: white;
+}
+/*Color a lo titulos solo que estan dentro de los header*/
+header h1 {
+    color: red;
+}
+
+/*header con color de fondo plomo y texto centrado*/
+header {
+background-color: #a39696;
+text-align: center;
+}
+
+
+
+
+
+
 
 /*Imagen con 200 pixeles */
 .logo {
@@ -12,11 +33,7 @@ body {
     width: 200px;
 
 }
-/*header con color de fondo plomo y texto centrado*/
-header {
-background-color: #a39696;
-text-align: center;
-}
+
 /*Links sin subrrayado, color blanco y en negrita*/
 nav a {
     text-decoration: none;
@@ -24,12 +41,14 @@ nav a {
     font-weight: bold;
 }
 
+
 /*Clase destacado con texto centrado y de color aqua*/
 .destacado {
    text-align: center;
    color: aqua;
 }
 
+/*Lineas visibles de las tablas*/
    table,
         th,
         td {
@@ -39,10 +58,5 @@ nav a {
             
         }
 
-header h1 {
-    color: red;
-}
 
-h2 {
-    color: white;
-}
+
