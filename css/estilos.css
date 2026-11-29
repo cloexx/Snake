@@ -5,27 +5,19 @@ body {
   background-color: #000000;
   color: white;
   font-family: "Courier New", Courier, monospace;
+  
 }
-/*Color blanco a los subtitulos*/
-
-h2 {
-  color: white;
-}
-/*Color a lo titulos solo que estan dentro de los header*/
-header h1 {
-  color: red;
-}
-
 /*header con color de fondo plomo y texto centrado*/
 header {
-  background-color: #a39696;
+  background-color: #ffffff;
   text-align: center;
 }
 
-/*Imagen con 200 pixeles */
-.logo {
-  width: 200px;
+/*Color a lo titulos solo que estan dentro de los header*/
+header h1 {
+  color: rgb(14, 12, 12);
 }
+
 
 /*Links sin subrrayado, color blanco y en negrita*/
 nav a {
@@ -33,11 +25,22 @@ nav a {
   color: white;
   font-weight: bold;
 }
+/*Lineas visibles de las tablas*/
+table,
+th,
+td {
+  border: 1px solid white;
+  border-collapse: collapse;
+  padding: 6px;
+}
 
-/*Clase destacado con texto centrado y de color aqua*/
-.destacado {
-  text-align: center;
-  color: aqua;
+/*Color blanco a los subtitulos*/
+
+h2 {
+  color: white;
+}
+input {
+    font-family: inherit;
 }
 
 /*Lineas visibles de las tablas*/
@@ -49,6 +52,19 @@ td {
   padding: 6px;
 }
 
-td {
-  color: orange;
+
+
+/*Imagen con 200 pixeles */
+.logo {
+  width: 200px;
 }
+
+
+
+/*Clase destacado con texto centrado y de color aqua*/
+.destacado {
+  text-align: center;
+  color: aqua;
+}
+
+
