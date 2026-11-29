@@ -1,3 +1,5 @@
+
+/* reset*/
 /*
 color del fondo del body negro y del texto blanco.
 */
@@ -5,26 +7,17 @@ body {
   background-color: #000000;
   color: white;
   font-family: "Courier New", Courier, monospace;
+  margin: 0;
   
 }
-/*header con color de fondo plomo y texto centrado*/
-header {
-  background-color: #ffffff;
-  text-align: center;
-}
-
-/*Color a lo titulos solo que estan dentro de los header*/
-header h1 {
-  color: rgb(14, 12, 12);
+/*Heredamos del padre el tipo de letra*/
+input, select, textarea {
+    font-family: inherit;
 }
 
 
-/*Links sin subrrayado, color blanco y en negrita*/
-nav a {
-  text-decoration: none;
-  color: white;
-  font-weight: bold;
-}
+/*base*/
+
 /*Lineas visibles de las tablas*/
 table,
 th,
@@ -32,6 +25,7 @@ td {
   border: 1px solid white;
   border-collapse: collapse;
   padding: 6px;
+  
 }
 
 /*Color blanco a los subtitulos*/
@@ -39,32 +33,65 @@ td {
 h2 {
   color: white;
 }
-input {
-    font-family: inherit;
+
+/*ESTRUCTURA*/
+
+/*header con color de fondo plomo y texto centrado*/
+header {
+  background-color: #ffffff;
+  text-align: center;
+  border: 4px dashed rgb(0, 0, 0);
+  border-radius: 50px;
+  margin: 10px;
+  padding: 10px 20px 10px 20px;
+
 }
 
-/*Lineas visibles de las tablas*/
-table,
-th,
-td {
-  border: 1px solid white;
-  border-collapse: collapse;
-  padding: 6px;
+/*Color a lo titulos solo que estan dentro de los header*/
+header h1 {
+  color: rgb(14, 12, 12);
+}
+
+/* Alineamos el texto en el centro damos un border radius de 10 px color rosa claro
+y un fondo plomo*/
+main {
+  text-align: center;
+  border: 4px solid rosybrown ;
+  border-radius: 50px;
+  background-color: rgb(51, 56, 56);
+  padding: 10px;
+  margin: 20px;
+}
+
+footer{
+  text-align: center;
+  border: 4px dashed white;
+  background-color: white;
+  border-radius: 50px;
+  margin: 20px;
+  color: black;
 }
 
 
+/*Links sin subrrayado, color blanco y en negrita*/
+nav a {
+  text-decoration: none;
+  color: rgb(31, 51, 51);
+  font-weight: bold;
+ 
+}
+
+
+/*COMPONENTES*/
 
 /*Imagen con 200 pixeles */
 .logo {
   width: 200px;
 }
 
-
-
 /*Clase destacado con texto centrado y de color aqua*/
 .destacado {
   text-align: center;
   color: aqua;
 }
-
 
