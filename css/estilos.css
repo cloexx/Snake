@@ -36,6 +36,10 @@ td {
 
 h2 {
   color: white;
+  margin-bottom: 40px;
+}
+p {
+ margin: 16px;
 }
 /*Imagenes sin colapsar*/
 img{
